@@ -1,6 +1,19 @@
 <!--.vue:单文件组件，一个vue文件就是一个组件-->
 <!--组件模板-->
 <template>
+  <h3>使用vue-router管理vue组件</h3>
+
+  <!--定义超接-->
+  <router-link to="/main1">组件1</router-link>
+  &nbsp;
+  <router-link to="/main2">组件2</router-link>
+
+  <br>
+  <!--使用router—view定义路由窗口-->
+  <router-view></router-view>
+
+
+  <hr>
   <h1>你好,{{msg}}</h1>
   <!--使用组件-->
   <!--驼峰命名-->
